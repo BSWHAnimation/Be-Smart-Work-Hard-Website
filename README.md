@@ -8,7 +8,7 @@
 
 Short stickman stories about heartbreak, discipline and starting over.
 
-### [Visit the website](https://wulingpong.github.io/Be-Smart-Work-Hard-Website/)
+### [Visit the website]([https://bswhanimation.github.io/Be-Smart-Work-Hard-Website/)
 
 [YouTube](https://www.youtube.com/@BeSmartWorkHard) · [Instagram](https://www.instagram.com/besmart_workhard/) · [TikTok](https://www.tiktok.com/@besmart_workhard)
 
