@@ -16,7 +16,7 @@ Short stickman stories about heartbreak, discipline and starting over.
 
 ## About
 
-This is the official website of BSWH Animation, a channel of 2D and 3D animated Shorts. The main hero wears a red and white scarf. The site brings the videos and social links together in one place.
+This is the official website of BSWH Animation, a channel of animated stickman Shorts. The main hero wears a red and white scarf. The site brings the videos and social links together in one place.
 
 ## Meet the crew
 
@@ -33,19 +33,22 @@ This is the official website of BSWH Animation, a channel of 2D and 3D animated 
 
 On the website, tap a character to make them jump.
 
-## Watch
+## Most popular
 
-**Stickman stories**
+<img src="wave-king.gif" width="110" alt="Stickman king in a crown and red cape, waving">
 
+1. [4 People. 1 Wall. 100 Days.](https://www.youtube.com/shorts/LmEsCDOx_XU)
+2. [Same 5 AM alarm. 365 days later](https://www.youtube.com/shorts/L53-bs5Wsus)
+3. [They Laughed at 15. Watch Him at 26.](https://www.youtube.com/shorts/OUwJud4I3ck)
+
+## Latest
+
+- [INK vs CHALK: Anime Stickman Fight](https://www.youtube.com/shorts/zwzbwgsPcmw)
+- [One Drip. 4 People. Which One Are You?](https://www.youtube.com/shorts/1RWlLUB1oj0)
+- [They Laughed at 15. Watch Him at 26.](https://www.youtube.com/shorts/OUwJud4I3ck)
+- [4 People. 1 Wall. 100 Days.](https://www.youtube.com/shorts/LmEsCDOx_XU)
 - [She Left Me for Him at 20. Then I Turned 30.](https://www.youtube.com/shorts/EDLV1y2AxOY)
 - [Same 5 AM alarm. 365 days later](https://www.youtube.com/shorts/L53-bs5Wsus)
-
-**3D shorts**
-
-- [You sink past the Titanic and keep going](https://www.youtube.com/shorts/OqXcD1Mxac0)
-- [What If a Bacterium Doubled in Size Every Second?](https://www.youtube.com/shorts/F2My0O9peYg)
-- [Can Allen Catch These in a Busy Park?](https://www.youtube.com/shorts/aPP7OP6M9lg)
-- [You sit next to the loudest kid on day one](https://www.youtube.com/shorts/V68EuGZsqXE)
 
 ## Built with
 
